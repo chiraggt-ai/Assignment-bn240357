@@ -1,0 +1,15 @@
+#include <iostream>
+
+using namespace std;
+int main ()
+{
+    int n = 10;
+    int count = 0;
+    for (int i = n; i >= 1; i= i - 1) 
+    {
+        count = count + i;
+
+    }
+    cout << count << endl;
+    return 0;
+}
